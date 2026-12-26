@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#1d2128">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Pip Takes Over</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <header id="hud">
+    <div id="coins"><i class="coin"></i><b id="coin-n">0</b></div>
+    <div id="meta">
+      <span id="rolls"><i class="mini-die"></i><b id="rolls-n">30</b><small id="rolls-t"></small></span>
+      <span id="shield" hidden>SHIELD <b id="shield-t"></b></span>
+      <button id="mute" aria-label="Sound">♪</button>
+    </div>
+  </header>
+  <section id="stage">
+    <div id="board">
+      <div id="centre">
+        <div id="bubble"><span id="say">Tap ROLL. Make the grey street ours.</span></div>
+        <div id="dice"><div class="die" id="d1"></div><div class="die" id="d2"></div>
+          <div id="dot" class="idle" aria-hidden="true"><span class="eye"></span><span class="eye"></span><span class="mouth"></span></div></div>
+        <button id="roll">ROLL</button>
+      </div>
+      <div id="pawn"><svg viewBox="0 0 60 60" aria-hidden="true">
+        <g id="pip">
+          <ellipse cx="30" cy="54" rx="15" ry="4.5" fill="#000" opacity=".25"/>
+          <path d="M18 52 Q19 38 25 32 L35 32 Q41 38 42 52 Z" fill="#c98a4b" stroke="#6b3f1a" stroke-width="2.5" stroke-linejoin="round"/>
+          <ellipse cx="30" cy="52" rx="14" ry="4.2" fill="#b0763c" stroke="#6b3f1a" stroke-width="2.5"/>
+          <circle cx="30" cy="22" r="14" fill="#d99a58" stroke="#6b3f1a" stroke-width="2.5"/>
+          <path d="M20 12 L24 2 L30 9 L36 2 L40 12 Z" fill="#fff6d6" stroke="#6b3f1a" stroke-width="2.2" stroke-linejoin="round"/>
+          <circle cx="24.5" cy="22" r="3.2" fill="#fff"/><circle cx="35.5" cy="22" r="3.2" fill="#fff"/>
+          <circle cx="25.4" cy="22.4" r="1.7" fill="#2a1a0c"/><circle cx="36.4" cy="22.4" r="1.7" fill="#2a1a0c"/>
+          <path d="M25 29 Q30 33 35 29" fill="none" stroke="#6b3f1a" stroke-width="2.2" stroke-linecap="round"/>
+        </g></svg></div>
+    </div>
+  </section>
+  <div id="debug" hidden><button data-d="rolls">+30 rolls</button><button data-d="skip">skip 10 min</button><button data-d="reset">reset</button></div>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
